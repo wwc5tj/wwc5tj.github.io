@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>冬夜放映室 — WWC 的 AI 短片实验</title>
+  <meta name="description" content="三个 5 秒的 AI 短片，都从一句话开始。雪夜、街灯，还有一只屋顶上的橘猫。">
+  <meta name="theme-color" content="#060d17">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wwc5tj.github.io/">
+  <meta property="og:title" content="冬夜放映室 — WWC 的 AI 短片实验">
+  <meta property="og:description" content="三个 5 秒的 AI 短片，都从一句话开始。">
+  <meta property="og:image" content="https://wwc5tj.github.io/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="冬夜放映室 — WWC 的 AI 短片实验">
+  <meta name="twitter:description" content="三个 5 秒的 AI 短片，都从一句话开始。">
+  <meta name="twitter:image" content="https://wwc5tj.github.io/assets/img/og-cover.jpg">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="冬夜放映室，回到首页">
+      <span class="brand__mark" aria-hidden="true">✦</span>
+      <span class="brand__name">冬夜放映室<small>WWC · FILM NOTES</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#films">短片</a>
+      <a href="#method">做法</a>
+      <a class="site-nav__ext" href="https://github.com/wwc5tj/wwc5tj.github.io" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__backdrop" aria-hidden="true">
+        <img src="assets/img/poster-snow-lamp-empty.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+      </div>
+      <canvas class="hero__snow" id="snow" aria-hidden="true"></canvas>
+
+      <div class="hero__inner">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>WWC · AI FILM NOTES · ISSUE 001</p>
+        <h1 id="hero-title">冬夜，<br><span>一句话成片。</span></h1>
+        <p class="hero__lede">三个 5 秒的片段，都从一句话开始。雪落、灯亮，还有一只路过的橘猫。</p>
+        <div class="hero__actions">
+          <a class="button" href="#films">开始放映 <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#method">看看怎么做的 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero__foot">
+          <dl class="hero__facts" aria-label="作品数据">
+            <div><dt>片段</dt><dd>03</dd></div>
+            <div><dt>每段时长</dt><dd>5s</dd></div>
+            <div><dt>画面</dt><dd>1080p</dd></div>
+          </dl>
+          <p class="hero__credit"><span>Word by word.</span><br>Frame by frame.<br>全部画面由 AI 生成。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section films" id="films" aria-labelledby="films-title">
+      <div class="section__head">
+        <p class="section-label"><span>01</span> 短片 · THE FILMS</p>
+        <h2 id="films-title">三个冬夜，<br><em>三段五秒。</em></h2>
+        <p class="section__intro">都是临时的念头——下雪天、路灯、屋顶上的猫。没有摄影机，也没有外景地；输入几句话，等上一分钟，画面就有了。</p>
+      </div>
+
+      <div class="film-grid">
+        <article class="film film--one">
+          <a class="film__frame" href="assets/video/snow-lamp-5s.mp4"
+             data-film data-src="assets/video/snow-lamp-5s.mp4"
+             data-poster="assets/img/poster-snow-lamp.jpg"
+             data-title="雪夜归人" data-sub="01 / SNOW LAMP"
+             aria-label="播放短片《雪夜归人》">
+            <img src="assets/img/poster-snow-lamp.jpg" alt="戴着毛线帽的年轻男子站在下雪的街边，仰起脸望向亮起的街灯。" width="1920" height="1080" loading="lazy">
+            <span class="film__index" aria-hidden="true">01</span>
+            <span class="film__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12 8 5.2Z" fill="currentColor"/></svg></span>
+            <span class="film__time" aria-hidden="true">00:05</span>
+          </a>
+          <div class="film__meta">
+            <div class="film__heading">
+              <h3>雪夜归人</h3>
+              <p class="film__type">SNOW LAMP</p>
+            </div>
+            <p class="film__desc">雪落在帽檐和肩上。他停下来，仰起脸，望向亮起的街灯。</p>
+            <ul class="film__tags" aria-label="关键词">
+              <li>雪夜</li><li>人物</li><li>街灯</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="film film--two">
+          <a class="film__frame" href="assets/video/snow-lamp-empty-5s.mp4"
+             data-film data-src="assets/video/snow-lamp-empty-5s.mp4"
+             data-poster="assets/img/poster-snow-lamp-empty.jpg"
+             data-title="空街的灯" data-sub="02 / THE STREETLAMP"
+             aria-label="播放短片《空街的灯》">
+            <img src="assets/img/poster-snow-lamp-empty.jpg" alt="深蓝色的雪夜里，一盏路灯照亮空旷的街道，失焦的雪花在灯前化作光斑。" width="1920" height="1080" loading="lazy">
+            <span class="film__index" aria-hidden="true">02</span>
+            <span class="film__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12 8 5.2Z" fill="currentColor"/></svg></span>
+            <span class="film__time" aria-hidden="true">00:05</span>
+          </a>
+          <div class="film__meta">
+            <div class="film__heading">
+              <h3>空街的灯</h3>
+              <p class="film__type">THE STREETLAMP</p>
+            </div>
+            <p class="film__desc">没有人经过。橘色的路灯光铺在街上，失焦的雪花从镜头前慢慢掠过。</p>
+            <ul class="film__tags" aria-label="关键词">
+              <li>雪夜</li><li>空镜</li><li>路灯</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="film film--three">
+          <a class="film__frame" href="assets/video/rooftop-cat-5s.mp4"
+             data-film data-src="assets/video/rooftop-cat-5s.mp4"
+             data-poster="assets/img/poster-rooftop-cat.jpg"
+             data-title="屋顶上的猫" data-sub="03 / ROOFTOP CAT"
+             aria-label="播放短片《屋顶上的猫》">
+            <img src="assets/img/poster-rooftop-cat.jpg" alt="一只橘猫在积雪的屋顶上行走，身后是圆月与远处的城市霓虹。" width="1920" height="1080" loading="lazy">
+            <span class="film__index" aria-hidden="true">03</span>
+            <span class="film__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12 8 5.2Z" fill="currentColor"/></svg></span>
+            <span class="film__time" aria-hidden="true">00:05</span>
+          </a>
+          <div class="film__meta">
+            <div class="film__heading">
+              <h3>屋顶上的猫</h3>
+              <p class="film__type">ROOFTOP CAT</p>
+            </div>
+            <p class="film__desc">月光照着覆雪的屋瓦，远处是城市霓虹。一只橘猫沿着屋脊，不紧不慢地走过。</p>
+            <ul class="film__tags" aria-label="关键词">
+              <li>月夜</li><li>橘猫</li><li>城市</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="method" id="method" aria-labelledby="method-title">
+      <div class="method__inner">
+        <div class="method__intro">
+          <p class="section-label"><span>02</span> 做法 · THE METHOD</p>
+          <h2 id="method-title">把文字，<br><em>交给镜头。</em></h2>
+          <p class="section__intro">用阿里云百炼的「视频合成」异步接口，把一句描述变成一段 MP4：提交任务、轮询进度、成功后自动下载。</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">01</span>
+            <div>
+              <h3>写下画面</h3>
+              <p>先想清楚：谁、在哪、什么光、怎么动。描述越具体，画面越接近；短提示词也可以交给模型自动扩写。</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">02</span>
+            <div>
+              <h3>提交并等待</h3>
+              <p>调用百炼文生视频模型，拿到任务 ID 后定时轮询。一条五秒的片子，通常一分钟左右跑完。</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">03</span>
+            <div>
+              <h3>收下成片</h3>
+              <p>下载 5 秒、1920 × 1080 的 MP4。脚本只用 Python 标准库，不需要安装第三方依赖。</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="terminal" aria-label="示例命令">
+          <div class="terminal__bar" aria-hidden="true">
+            <i></i><i></i><i></i>
+            <span class="terminal__name">bailian_video.py — 示例</span>
+          </div>
+          <pre><code><span class="c-dim">$</span> python bailian_video.py <span class="c-amber">"一只小猫在月光下的屋顶上奔跑，城市霓虹在远处闪烁，电影级画质，流畅运镜"</span> --duration 5 --ratio 16:9</code></pre>
+        </div>
+        <p class="terminal__note">视频链接只有 24 小时有效，脚本会在生成完成后立刻把文件下载到本地。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__brand">冬夜放映室</p>
+        <p class="site-footer__quote">雪落无声，屏幕发光。</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="页脚导航">
+        <a href="#top">回到顶端 <span aria-hidden="true">↑</span></a>
+        <a href="https://github.com/wwc5tj/wwc5tj.github.io" target="_blank" rel="noopener noreferrer">站点源码 <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/wwc5tj" target="_blank" rel="noopener noreferrer">@wwc5tj <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+    <p class="site-footer__legal"><span>© <span id="year">2026</span> WWC</span><span>所有影片均由 AI 生成</span><span>Hosted on GitHub Pages</span></p>
+  </footer>
+
+  <dialog class="player" id="player" aria-labelledby="player-title">
+    <div class="player__shell">
+      <div class="player__head">
+        <div>
+          <p class="player__eyebrow" id="player-sub">Now playing</p>
+          <h2 id="player-title">短片</h2>
+        </div>
+        <button class="player__close" id="player-close" type="button" aria-label="关闭播放器">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="player__screen">
+        <video id="player-video" controls playsinline preload="metadata"></video>
+      </div>
+      <p class="player__foot">1920 × 1080 · 5 秒 · 声音已开启</p>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript-note">浏览器没有启用 JavaScript：点击任一短片的封面，即可直接打开 MP4 文件。</p>
+  </noscript>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
