@@ -40,7 +40,8 @@ gh api -X POST repos/wwc5tj/wwc5tj.github.io/pages `
 
 ## Notes
 
-- The three clips are AI-generated video experiments made with Alibaba Cloud Bailian's asynchronous video synthesis API (5 s each; 1920 × 1080).
+- The three clips are AI-generated video experiments made with Alibaba Cloud Bailian's asynchronous video synthesis API (5 s each; 1920 × 1080, 30 fps).
+- The files in `assets/video/` are web-optimized 1080p H.264 copies (CRF 26, AAC audio, `+faststart`) of the original downloads — about 10 MB total instead of 32 MB. The untouched originals remain in the first commit.
 - Posters were extracted from the clips themselves; the snow overlay is generated in the browser with `<canvas>` and respects `prefers-reduced-motion`.
 - Source video names are preserved in `assets/video/`.
 
